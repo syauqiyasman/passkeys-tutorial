@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Passkey Demo</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/vendor/index.umd.min.js"></script>
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <main class="card">
+    <div class="icon" aria-hidden="true">✦</div>
+    <p class="eyebrow">DEMO WEBAUTHN</p>
+    <h1>Masuk tanpa kata sandi.</h1>
+    <p class="description">Gunakan sidik jari, pengenalan wajah, atau PIN perangkat untuk mengakses akun Anda dengan aman.</p>
+    <form id="form">
+      <label for="username">Nama pengguna</label>
+      <input id="username" name="username" autocomplete="username webauthn" placeholder="contoh: budi" maxlength="191" required>
+      <button id="login" type="submit">Masuk dengan passkey <span>→</span></button>
+      <button id="register" class="secondary" type="button">Buat akun &amp; passkey</button>
+    </form>
+    <div id="account" hidden>
+      <p>Anda masuk sebagai <strong id="account-name"></strong>.</p>
+      <button id="logout" class="secondary" type="button">Keluar</button>
+    </div>
+    <p id="message" role="status" aria-live="polite"></p>
+    <div class="footer"><span>✳</span> Dilindungi oleh WebAuthn <span>·</span> Tanpa kata sandi</div>
+  </main>
+</body>
+</html>
